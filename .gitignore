@@ -1,0 +1,5 @@
+/dist/
+/node_modules/
+/compiled/
+/site-build*/
+.DS_Store

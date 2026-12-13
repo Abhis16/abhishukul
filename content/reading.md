@@ -1,9 +1,4 @@
-+++
-title = ""
-template = "about.html"
-+++
-
-Here are links to some writings (arbitrarily ordered) I've found interesting. I suppose you can read them to ~~procrastinate~~ broaden your horizons.
+Here are links to some writings (arbitrarily ordered) I've found interesting. I suppose you can read them to <del>procrastinate</del> broaden your horizons.
 
 * [Universal Love, Said The Cactus Person - Scott Alexander](https://slatestarcodex.com/2015/04/21/universal-love-said-the-cactus-person/)
 * [Reductionism 101: Dissolving the Question - Eliezer Yudkowsky](https://www.lesswrong.com/s/p3TndjYbdYaiWwm9x/p/Mc6QcrsbH5NRXbCRX)

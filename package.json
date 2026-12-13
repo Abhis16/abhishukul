@@ -1,0 +1,8 @@
+{
+  "name": "abhishukul-site",
+  "private": true,
+  "description": "Local KaTeX assets for the static site",
+  "dependencies": {
+    "katex": "0.19.1"
+  }
+}
