@@ -1,76 +1,103 @@
-<!DOCTYPE html>
+<!doctype html>
+
 <html lang="en">
+ <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My first post · Abhi Shukul</title>
+  <style>:root {
+  color-scheme: light;
+  --paper: #faf9f5;
+  --ink: #262724;
+  --muted: #64665f;
+  --link: #345d75;
+  --rule: #d8d8cf;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.2rem/1.55 "STIX Two Text", Georgia, serif;
+}
 
-<head>
-    <meta charset="utf-8">
-    <title>Sub specie aeternitatis</title>
-    <meta name="description" content="Abhi&#x27;s website">
-    <link rel="stylesheet" href="https://abhishukul.com/style.css">
-    
-</head>
+* { box-sizing: border-box; }
 
-<body>
-    <header>
-        
-        
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.10.0/dist/katex.min.css"
-            integrity="sha384-9eLZqc9ds8eNjO3TmqPeYcDj8n+Qfa4nuSiGYa6DjLNcv9BtN69ZIulL9+8CqC9Y" crossorigin="anonymous">
+body {
+  max-width: 35rem;
+  margin: 0 auto;
+  padding: clamp(2rem, 7vh, 5rem) 1.2rem 4rem;
+}
 
-        <script defer src="https://cdn.jsdelivr.net/npm/katex@0.10.0/dist/katex.min.js"
-            integrity="sha384-K3vbOmF2BtaVai+Qk37uypf7VrgBubhQreNQe9aGsz9lB63dIFiQVlJbr92dw2Lx"
-            crossorigin="anonymous"></script>
-        <script defer src="https://cdn.jsdelivr.net/npm/katex@0.10.0/dist/contrib/mathtex-script-type.min.js"
-            integrity="sha384-zWYbd0NBwgTsgIdFKVprSfTh1mbMPe5Hz1X3yY4Sd1h/K1cQoUe36OGwAGz/PcDy"
-            crossorigin="anonymous"></script>
-        
-        <script defer src="https://cdn.jsdelivr.net/npm/katex@0.10.0/dist/contrib/auto-render.min.js"
-            integrity="sha384-kmZOZB5ObwgQnS/DuDg6TScgOiWWBiVt0plIRkZCmE6rDZGrEOQeHM5PcHi+nyqe" crossorigin="anonymous"
-            onload="renderMathInElement(document.body);"></script>
-        
-        
-        
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem 1.25rem;
+  padding-bottom: .85rem;
+  border-bottom: 1px solid var(--rule);
+  font-size: .76rem;
+  line-height: 1.5;
+}
 
-        
-        
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.10.0/dist/katex.min.css"
-            integrity="sha384-9eLZqc9ds8eNjO3TmqPeYcDj8n+Qfa4nuSiGYa6DjLNcv9BtN69ZIulL9+8CqC9Y" crossorigin="anonymous">
-        
-        
-        <div class="container">
-            <nav>
-                <a href="https:&#x2F;&#x2F;abhishukul.com" class="site-title">Sub specie aeternitatis</a>
-                <div class="nav-links">
-                    
-                    <a href="/writings/">Writings</a>
-                    
-                    <a href="/misc/">Misc.</a>
-                    
-                    <a href="/about/">About</a>
-                    
-                </div>
-            </nav>
-        </div>
-    </header>
-    <main class="container">
-        
-<h1 class="title">
-    My first post
-</h1>
-<p class="subtitle"><strong>2025-03-03</strong></p>
-<blockquote>
-<p>"Death is not an event of life. Death is not lived through.
-If by eternity is understood not endless temporal duration but timelessness, then he lives eternally who lives in the present.
-Our life is endless in the way that our visual field is without limit." - Ludwig Wittgenstein, Tractatus</p>
-</blockquote>
-<p>“I've never done anything but dream. This, and this alone, has been the meaning of my life. My only real concern has been my inner life.” - Fernando Pessoa, The Book of Disquiet</p>
+a {
+  color: var(--link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
 
+a:hover { color: var(--ink); }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+nav a { color: var(--muted); text-decoration: none; padding-block: .2rem; }
+nav a:hover, nav a[aria-current] { color: var(--ink); text-decoration: underline; }
 
-    </main>
-    <footer>
-        <div class="container">
-            <p>Made with <a href="https://www.getzola.org/">Zola</a>.</p>
-        </div>
-    </footer>
-</body>
+main { margin-top: clamp(1.25rem, 3vh, 1.75rem); }
+h2, .site-name, .post-title { font-weight: 500; line-height: 1.08; text-wrap: balance; }
+.site-name { font-size: clamp(2.4rem, 6vw, 3.4rem); letter-spacing: -.045em; margin: 0 0 1rem; }
+.post-title { font-size: 1.65rem; letter-spacing: -.025em; margin: 0 0 .35rem; }
+h2 { font-size: 1.45rem; letter-spacing: -.025em; margin: 0 0 1rem; }
+p { margin: 1rem 0; }
+.recent { margin-top: 3rem; }
 
-</html>
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.post-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.post-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .15rem 1rem;
+  border-top: 1px solid var(--rule);
+  padding: .75rem 0;
+}
+
+main > .post-list > li:first-child { border-top: 0; }
+
+time { font-size: .72rem; line-height: 1.5; color: var(--muted); }
+article > time { display: block; margin-bottom: 2rem; }
+blockquote { margin: 1.6rem 0; border-left: 2px solid var(--rule); padding-left: 1rem; }
+main ul:not(.post-list) { padding-left: 1.1rem; }
+main ul:not(.post-list) li { margin-block: .45rem; }
+.katex-display { overflow-x: auto; overflow-y: hidden; padding-block: .25rem; }
+</style></head>
+ <body>
+  <header>
+   <p class="site-name">Abhi Shukul</p>
+   <nav aria-label="Main navigation"><a href="/">Home</a><a href="/writings/">Writing</a><a href="/research/">Research</a></nav></header>
+  <main>
+   <article>
+    <h1 class="post-title">My first post</h1>
+    <time datetime="2025-03-03">March 3, 2025</time>
+    <blockquote>
+     <p>&ldquo;Death is not an event of life. Death is not lived through.  If by eternity is understood not endless temporal duration but timelessness, then he lives eternally who lives in the present. Our life is endless in the way that our visual field is without limit.&rdquo; - Ludwig Wittgenstein, Tractatus</p></blockquote>
+    <p>“I&rsquo;ve never done anything but dream. This, and this alone, has been the meaning of my life. My only real concern has been my inner life.” - Fernando Pessoa, The Book of Disquiet</p></article></main></body></html>
