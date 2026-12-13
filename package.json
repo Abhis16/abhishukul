@@ -4,5 +4,8 @@
   "description": "Local KaTeX assets for the static site",
   "dependencies": {
     "katex": "0.19.1"
+  },
+  "devDependencies": {
+    "linkedom": "0.18.15"
   }
 }
