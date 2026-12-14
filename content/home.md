@@ -1,5 +1,5 @@
-I'm a computer science PhD student at [UIUC](https://theoryincs.web.illinois.edu/).
-I did my undergrad at [UMich](https://lsa.umich.edu/math) in math and computer science.
+I'm a computer science PhD student at [UIUC](https://theoryincs.web.illinois.edu/) and 
+did my undergrad at [UMich](https://lsa.umich.edu/math) in math and computer science.
 I am broadly interested in error-correction, complexity theory, and cryptography.
 Lately, I've been thinking about quantum codes and locally correctable/decodable codes.
 
